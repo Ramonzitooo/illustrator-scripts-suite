@@ -1,0 +1,12 @@
+# OS & Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
+
+# Node / Temporary
+node_modules/
+*.log
+.claude/
+QR ILUSTRATOR/brave_mclaren.html
