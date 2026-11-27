@@ -3,7 +3,7 @@
 
 /**
  * Universal Grid Brockmann
- * @version 6.5.0 (Gold Standard Edition)
+ * @version 6.5.1 (Gold Standard Edition)
  * @description O gerador definitivo de grades tipográficas no estilo suíço (Müller-Brockmann).
  *              Inclui Baseline Grid (Linhas de Base Tipográficas ancoradas no leading),
  *              Ajuste Matemático Canónico de Müller-Brockmann (Snap to Baseline),
@@ -19,7 +19,7 @@
 
     var CFG = {
         scriptName: 'Universal Grid Brockmann',
-        scriptVersion: '6.5.0',
+        scriptVersion: '6.5.1',
         edition: 'Gold Standard Edition',
         layerPrefix: 'GRID_',
         previewLayerName: '_GRID_PREVIEW_TEMP',
@@ -503,7 +503,8 @@
 
     function paintStatusText(el, text, rgba) {
         el.text = text;
-        try { el.graphics.foregroundColor = el.graphics.newPen(el.graphics.PenType.SOLID_COLOR, rgba, 1); } catch(e){}
+        // ScriptUI: foregroundColor exige um Brush (newPen não pinta texto)
+        try { el.graphics.foregroundColor = el.graphics.newBrush(el.graphics.BrushType.SOLID_COLOR, rgba); } catch(e){}
     }
     function setStatusOk(el, msg)      { paintStatusText(el, '✅  ' + msg, [0.35, 0.85, 0.35, 1]); }
     function setStatusError(el, msg)   { paintStatusText(el, '⚠  ' + msg,  [1, 0.4, 0.15, 1]); }

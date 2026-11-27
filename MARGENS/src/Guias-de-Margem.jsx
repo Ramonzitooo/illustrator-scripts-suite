@@ -3,7 +3,7 @@
  * @description Cria linhas-guia de margem, sangria (bleed), marcas de corte (crop marks)
  *              e páginas espelhadas (spreads/facing pages) na(s) prancheta(s) do Illustrator,
  *              com Live Preview em tempo real e presets clássicos (Van de Graaf, Áureo, Editorial).
- * @version 3.0.0 (Master Edition)
+ * @version 3.1.0 (Master Edition)
  * @target illustrator
  * @compatibility CC 2019 - CC 2026, Win/Mac
  */
@@ -19,7 +19,7 @@
     // =========================================================
     var CFG = {
         scriptName: 'Guias de Margem Pro',
-        version: '3.0.0',
+        version: '3.1.0',
         edition: 'Master Edition',
         layerName: 'Guias de Margem',
         previewLayerName: '_GUIAS_PREVIEW_TEMP',
@@ -31,6 +31,10 @@
     // =========================================================
     if (!/illustrator/i.test(app.name)) {
         alert('Execute este script dentro do Adobe Illustrator.');
+        return;
+    }
+    if (CFG.aiVers < 23) {
+        alert('"' + CFG.scriptName + '" requer Adobe Illustrator CC 2019 (v23) ou superior.\nVersão detectada: ' + app.version);
         return;
     }
     if (app.documents.length === 0) {
@@ -118,7 +122,8 @@
         pInfo.margins = [10, 8, 10, 8];
         pInfo.alignChildren = 'left';
         var lblStatus = pInfo.add('statictext', undefined, '✓ Unidade: ' + unitInfo.name + ' (' + unitInfo.abbr + ') | ' + totalArtboards + ' prancheta(s) detectada(s)');
-        lblStatus.graphics.foregroundColor = w.graphics.newPen(w.graphics.PenType.SOLID_COLOR, [0.1, 0.65, 0.35, 1], 1);
+        // ScriptUI: foregroundColor exige Brush (newPen não pinta texto)
+        lblStatus.graphics.foregroundColor = w.graphics.newBrush(w.graphics.BrushType.SOLID_COLOR, [0.1, 0.65, 0.35, 1]);
 
         // Painel Presets Rápidos
         var pPresets = w.add('panel', undefined, '1. Presets de Diagramação & Proporção');
@@ -389,6 +394,11 @@
             result = coletarOpcoes();
             if (!result) {
                 alert('Valores de margem ou sangria inválidos.');
+                return;
+            }
+            if (result.incluirSangria && !(result.sangria > 0)) {
+                alert('Informe um valor de sangria maior que zero\nou desmarque "Guias de Sangria".');
+                edtBleed.active = true;
                 return;
             }
             removerPreviewLayer();

@@ -80,6 +80,11 @@ filesToTest.forEach(relPath => {
             errors.push(`Linha ${lineNum}: Uso proibido de Arrow Function '=>'`);
         }
 
+        // Checar bug clássico ScriptUI: foregroundColor exige Brush (newPen não pinta texto)
+        if (/\.foregroundColor\s*=\s*.*\.newPen\s*\(/.test(lineWithoutStrings)) {
+            errors.push(`Linha ${lineNum}: 'graphics.foregroundColor' deve receber newBrush(), não newPen()`);
+        }
+
         // Checar template literals (crase fora de regex)
         if (/`/.test(cleanLine) && !/\/.`\//.test(cleanLine)) {
             // Verifica se a crase não está num regex como /[`~]/

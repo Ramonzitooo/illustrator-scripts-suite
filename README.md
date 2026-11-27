@@ -15,14 +15,14 @@
 | Pacote / Script | Versão | O que inclui | Download Direto |
 | :--- | :--- | :--- | :--- |
 | **📦 Suíte Completa (`.zip`)** | `Gold Edition` | Todos os **8 scripts `.jsx`**, instalador automático Windows (`.bat`), exemplos CSV e documentação | [Baixar Pacote Completo (.zip)](https://github.com/Ramonzitooo/illustrator-scripts-suite/releases/latest/download/illustrator-scripts-suite-gold.zip) |
-| **1. Universal Grid Brockmann** | `v6.5.0 Gold` | Grid suíço modular, *Snap to Baseline*, Modo Estúdio e rótulos editoriais | [Baixar .jsx](https://github.com/Ramonzitooo/illustrator-scripts-suite/releases/latest/download/Universal-Grid-Brockmann.jsx) |
-| **2. BentoGrid Generator** | `v4.5.0 Gold` | Layouts Bento UI (Apple/Linear), *Fit to Selection*, borda `1pt` e exportador CSS/Tailwind | [Baixar .jsx](https://github.com/Ramonzitooo/illustrator-scripts-suite/releases/latest/download/BENTOGRID.jsx) |
-| **3. Color Shuffler Ultra** | `v3.0.0 Master` | Roda cromática, gradientes $0^\circ\text{–}360^\circ$, *Anti-Clumping*, morfologia 3D e `SpotColor` | [Baixar .jsx](https://github.com/Ramonzitooo/illustrator-scripts-suite/releases/latest/download/Color-Shuffler.jsx) |
-| **4. Gerador QR Pro** | `v4.5.0 Gold` | Vetor puro ISO 18004, PIX EMVCo/CRC16, 11 formatos, CMYK `K:100`, Pantone e Lote CSV | [Baixar .jsx](https://github.com/Ramonzitooo/illustrator-scripts-suite/releases/latest/download/gerador_qr_illustrator.jsx) |
-| **5. Nuvem de Palavras Pro** | `v2.0.0 Master` | Espiral de Arquimedes, **Modo Logo Central**, fontes do doc (`★`), Re-Seed e curvas | [Baixar .jsx](https://github.com/Ramonzitooo/illustrator-scripts-suite/releases/latest/download/Nuvem-de-Palavras.jsx) |
-| **6. Halftone Pro** | `v2.0.0 Studio` | Retícula hexagonal equilátera, 6 geometrias, luminância `SpotColor` e `CompoundPath` | [Baixar .jsx](https://github.com/Ramonzitooo/illustrator-scripts-suite/releases/latest/download/Halftone.jsx) |
-| **7. Block Text** | `v3.0.0 Master` | Alinhamento tipográfico por largura, auto-encaixe em caixa guia, *Swatches* e curvas | [Baixar .jsx](https://github.com/Ramonzitooo/illustrator-scripts-suite/releases/latest/download/BLOCK-TEXT.jsx) |
-| **8. Guias de Margem Pro** | `v3.0.0 Master` | Margens, sangria, marcas de corte reais (`0.5pt K:100`), *Spreads* e Van de Graaf | [Baixar .jsx](https://github.com/Ramonzitooo/illustrator-scripts-suite/releases/latest/download/Guias-de-Margem.jsx) |
+| **1. Universal Grid Brockmann** | `v6.5.1 Gold` | Grid suíço modular, *Snap to Baseline*, Modo Estúdio e rótulos editoriais | [Baixar .jsx](https://github.com/Ramonzitooo/illustrator-scripts-suite/releases/latest/download/Universal-Grid-Brockmann.jsx) |
+| **2. BentoGrid Generator** | `v4.5.1 Gold` | Layouts Bento UI (Apple/Linear), *Fit to Selection*, borda `1pt` e exportador CSS/Tailwind | [Baixar .jsx](https://github.com/Ramonzitooo/illustrator-scripts-suite/releases/latest/download/BENTOGRID.jsx) |
+| **3. Color Shuffler Ultra** | `v3.0.1 Master` | Roda cromática, gradientes $0^\circ\text{–}360^\circ$, *Anti-Clumping*, morfologia 3D e `SpotColor` | [Baixar .jsx](https://github.com/Ramonzitooo/illustrator-scripts-suite/releases/latest/download/Color-Shuffler.jsx) |
+| **4. Gerador QR Pro** | `v4.5.1 Gold` | Vetor puro ISO 18004, PIX EMVCo/CRC16, 11 formatos, CMYK `K:100`, Pantone e Lote CSV | [Baixar .jsx](https://github.com/Ramonzitooo/illustrator-scripts-suite/releases/latest/download/gerador_qr_illustrator.jsx) |
+| **5. Nuvem de Palavras Pro** | `v2.0.2 Master` | Espiral de Arquimedes, **Modo Logo Central**, fontes do doc (`★`), Re-Seed e curvas | [Baixar .jsx](https://github.com/Ramonzitooo/illustrator-scripts-suite/releases/latest/download/Nuvem-de-Palavras.jsx) |
+| **6. Halftone Pro** | `v2.0.1 Studio` | Retícula hexagonal equilátera, 6 geometrias, luminância `SpotColor` e `CompoundPath` | [Baixar .jsx](https://github.com/Ramonzitooo/illustrator-scripts-suite/releases/latest/download/Halftone.jsx) |
+| **7. Block Text** | `v3.0.1 Master` | Alinhamento tipográfico por largura, auto-encaixe em caixa guia, *Swatches* e curvas | [Baixar .jsx](https://github.com/Ramonzitooo/illustrator-scripts-suite/releases/latest/download/BLOCK-TEXT.jsx) |
+| **8. Guias de Margem Pro** | `v3.1.0 Master` | Margens, sangria, marcas de corte reais (`0.5pt K:100`), *Spreads* e Van de Graaf | [Baixar .jsx](https://github.com/Ramonzitooo/illustrator-scripts-suite/releases/latest/download/Guias-de-Margem.jsx) |
 
 > Para navegar pelos arquivos diretamente no repositório ou ver todas as versões, acesse [Releases](https://github.com/Ramonzitooo/illustrator-scripts-suite/releases).
 
@@ -47,7 +47,7 @@ flowchart TD
 
 ## 🛠️ O que cada ferramenta faz (Descrição Detalhada)
 
-### 1. Universal Grid Brockmann (`v6.5.0 Gold`)
+### 1. Universal Grid Brockmann (`v6.5.1 Gold`)
 > Sistema de grades modulares suíças fundamentado em Josef Müller-Brockmann (*Grid Systems in Graphic Design*, 1981).
 - **Código:** [`GRIDS/src/Universal Grid Brockmann.jsx`](GRIDS/src/Universal%20Grid%20Brockmann.jsx) · **Manual:** [`GRIDS/README.md`](GRIDS/README.md) · **Download:** [Baixar .jsx](https://github.com/Ramonzitooo/illustrator-scripts-suite/releases/latest/download/Universal-Grid-Brockmann.jsx)
 - **O que ela tem:**
@@ -55,7 +55,7 @@ flowchart TD
   - **Modo Estúdio vs. Guias Nativas**: preserva cores temáticas (Ciano, Magenta, Laranja, Dark Mode) e hierarquia de espessuras (`0.35pt` / `0.20pt`) em camada travada não-imprimível (`printable = false`).
   - Presets editoriais e digitais (*6 col Suíço*, *12 col Avançado*, *Revista 2/3 colunas*, *Mobile/Desktop*, *Regra dos Terços*), aplicação em múltiplas pranchetas, rótulos ilimitados (`A..Z, AA...`) e proteção anti-freeze (máx. 600 linhas de baseline).
 
-### 2. BentoGrid Generator (`v4.5.0 Gold`)
+### 2. BentoGrid Generator (`v4.5.1 Gold`)
 > Gerador algorítmico de layouts Bento Grid estilo Apple, Linear UI e Raycast com exportação para código.
 - **Código:** [`BENTO GRID/src/BENTOGRID.jsx`](BENTO%20GRID/src/BENTOGRID.jsx) · **Manual:** [`BENTO GRID/README.md`](BENTO%20GRID/README.md) · **Download:** [Baixar .jsx](https://github.com/Ramonzitooo/illustrator-scripts-suite/releases/latest/download/BENTOGRID.jsx)
 - **O que ela tem:**
@@ -63,7 +63,7 @@ flowchart TD
   - **Fit to Selection**: encaixa o grid exatamente nas coordenadas e dimensões da seleção ativa.
   - Borda fina calibrada de `1pt` em qualquer unidade (`px`, `pt`, `mm`, `cm`, `in`), camada não destrutiva `"BentoGrid"` (`BentoGrid_CxL`), suporte a amostras **Pantone (`SpotColor`)** e janela copiável de **CSS Grid & Tailwind** (`col-start / row-start`).
 
-### 3. Color Shuffler Ultra (`v3.0.0 Master`)
+### 3. Color Shuffler Ultra (`v3.0.1 Master`)
 > Motor cromático matemático com harmonias automáticas, gradientes contínuos, coloração de grafos e morfologia 3D.
 - **Código:** [`COLOR SHUFFLER/src/Color-Shuffler.jsx`](COLOR%20SHUFFLER/src/Color-Shuffler.jsx) · **Manual:** [`COLOR SHUFFLER/README.md`](COLOR%20SHUFFLER/README.md) · **Download:** [Baixar .jsx](https://github.com/Ramonzitooo/illustrator-scripts-suite/releases/latest/download/Color-Shuffler.jsx)
 - **O que ela tem:**
@@ -71,7 +71,7 @@ flowchart TD
   - **Arranjo Espacial**: aleatório Fisher-Yates, **Anti-Clumping** (Graph-Coloring 2D que impede objetos encostados de repetirem cor), gradiente linear em ângulo livre ($0^\circ\text{–}360^\circ$), gradiente radial e dispersão orgânica (*Jitter* 0%–100%).
   - **Morfologia 3D & Preview**: jitter de rotação ($\pm 5^\circ\text{–}180^\circ$), escala ($\pm 5\%\text{–}50\%$), opacidade variável, **Smart Stroke** (contorno automático 30% mais escuro), navegador de sementes (`← Anterior / Próximo →`) e snapshot atômico.
 
-### 4. Gerador QR Pro (`v4.5.0 Gold`)
+### 4. Gerador QR Pro (`v4.5.1 Gold`)
 > Gerador de QR Codes vetoriais puros (ISO/IEC 18004) projetado para pré-impressão offset, embalagens e crachás em lote.
 - **Código:** [`QR ILUSTRATOR/src/gerador_qr_illustrator.jsx`](QR%20ILUSTRATOR/src/gerador_qr_illustrator.jsx) · **Manual:** [`QR ILUSTRATOR/README.md`](QR%20ILUSTRATOR/README.md) · **Exemplo CSV:** [`exemplo_lote.csv`](QR%20ILUSTRATOR/exemplos/exemplo_lote.csv) · **Download:** [Baixar .jsx](https://github.com/Ramonzitooo/illustrator-scripts-suite/releases/latest/download/gerador_qr_illustrator.jsx)
 - **O que ela tem:**
@@ -79,7 +79,7 @@ flowchart TD
   - **Rigor de Gráfica**: preto puro CMYK (`C:0 M:0 Y:0 K:100`), preservação nativa de amostras **Pantone (`SpotColor`)** e unificação em `CompoundPath` para corte/plotter.
   - **Estilos & Produtividade**: módulos quadrados, arredondados ou pontos; reserva central de logotipo com ECC `H` (30%); *Fit to Selection*; **Modo Lote CSV** UTF-8 com `QR_Lote_Master` e legendas automáticas.
 
-### 5. Nuvem de Palavras Pro (`v2.0.0 Master`)
+### 5. Nuvem de Palavras Pro (`v2.0.2 Master`)
 > Estação de tipografia generativa e nuvens de palavras vetorizadas com zona de exclusão para logotipos.
 - **Código:** [`NUVEM DE PALAVRAS/src/Nuvem-de-Palavras.jsx`](NUVEM%20DE%20PALAVRAS/src/Nuvem-de-Palavras.jsx) · **Manual:** [`NUVEM DE PALAVRAS/README.md`](NUVEM%20DE%20PALAVRAS/README.md) · **Download:** [Baixar .jsx](https://github.com/Ramonzitooo/illustrator-scripts-suite/releases/latest/download/Nuvem-de-Palavras.jsx)
 - **O que ela tem:**
@@ -87,7 +87,7 @@ flowchart TD
   - **Live Preview & Re-Seed**: pré-visualização instantânea na camada autolimpante `__Nuvem_Preview_Temp__` e botão `[ 🎲 Nova Distribuição ]`.
   - **Tipografia & Linguagem**: fontes ativas do documento destacadas com `★`, dicionário com +250 *stop words* PT-BR preservando acentos, escala logarítmica/linear, profundidade por opacidade, rotação ortogonal e conversão automática em curvas (`Create Outlines`).
 
-### 6. Halftone Pro (`v2.0.0 Studio`)
+### 6. Halftone Pro (`v2.0.1 Studio`)
 > Gerador de retículas e meio-tom (*halftone*) vetorial puro a partir de vetores planos, gradientes ou imagens raster.
 - **Código:** [`HALFTONE/src/Halftone.jsx`](HALFTONE/src/Halftone.jsx) · **Manual:** [`HALFTONE/README.md`](HALFTONE/README.md) · **Download:** [Baixar .jsx](https://github.com/Ramonzitooo/illustrator-scripts-suite/releases/latest/download/Halftone.jsx)
 - **O que ela tem:**
@@ -95,7 +95,7 @@ flowchart TD
   - **6 Geometrias Vetoriais**: Círculos, Quadrados, Losangos (*Diamonds*), Linhas (*Scanlines*), Anéis Vazados (*Rings*) e Cruzes Técnicas.
   - Cálculo fiel de luminância em `SpotColor` (Pantone + fator de *tint*), canvas interativo de preview na janela + preview na prancheta e unificação automática em `CompoundPath` para serigrafia, plotter e corte a laser.
 
-### 7. Block Text (`v3.0.0 Master`)
+### 7. Block Text (`v3.0.1 Master`)
 > Alinhador e escalonador tipográfico modular por largura com auto-encaixe em caixa guia.
 - **Código:** [`TEXTO BLOCADO/src/BLOCK TEXT.jsx`](TEXTO%20BLOCADO/src/BLOCK%20TEXT.jsx) · **Manual:** [`TEXTO BLOCADO/README.md`](TEXTO%20BLOCADO/README.md) · **Download:** [Baixar .jsx](https://github.com/Ramonzitooo/illustrator-scripts-suite/releases/latest/download/BLOCK-TEXT.jsx)
 - **O que ela tem:**
@@ -103,7 +103,7 @@ flowchart TD
   - **Auto-Encaixe em Caixa Guia (*Fit to Bounding Box*)**: inclua um retângulo na seleção para preencher altura e largura exatas automaticamente.
   - Alternância cromática por linha usando paletas editoriais (*Editorial Dark & Gold*, *Swiss Modern*, *Cyberpunk Neon*, etc.) ou *Swatches* do documento (preservando `SpotColor`), remoção opcional da guia e conversão em curvas (`Create Outlines`).
 
-### 8. Guias de Margem Pro (`v3.0.0 Master`)
+### 8. Guias de Margem Pro (`v3.1.0 Master`)
 > Gerador profissional de margens, sangria (*bleed*), marcas de corte reais e páginas espelhadas (*spreads*).
 - **Código:** [`MARGENS/src/Guias-de-Margem.jsx`](MARGENS/src/Guias-de-Margem.jsx) · **Manual:** [`MARGENS/README.md`](MARGENS/README.md) · **Download:** [Baixar .jsx](https://github.com/Ramonzitooo/illustrator-scripts-suite/releases/latest/download/Guias-de-Margem.jsx)
 - **O que ela tem:**

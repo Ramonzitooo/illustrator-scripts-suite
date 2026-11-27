@@ -5,7 +5,7 @@
  *              estilo moderno de cards (bordas sutis Apple/Linear), leitura de amostras do doc (RGB, CMYK, SpotColor/Pantone),
  *              placeholders de UI, Live Preview na prancheta e exportação de tokens CSS/Tailwind copiáveis.
  * @author Ramon Cavalcanti & Antigravity Suite
- * @version 4.5.0 (Gold Standard Edition)
+ * @version 4.5.1 (Gold Standard Edition)
  * @target illustrator
  * @compatibility CC 2019 - CC 2026, Win/Mac
  */
@@ -39,7 +39,7 @@
     // =========================================================
     var CFG = {
         scriptName: 'BentoGrid Generator',
-        version: '4.5.0',
+        version: '4.5.1',
         edition: 'Gold Standard Edition',
         aiVers: parseFloat(app.version),
         previewLayerName: '_BENTO_PREVIEW_TEMP',
@@ -524,7 +524,8 @@
         var lblCapacidade = statusBox.add('statictext', undefined, '');
         var lblCelulas = statusBox.add('statictext', undefined, '');
         var lblAviso = statusBox.add('statictext', undefined, '');
-        lblAviso.graphics.foregroundColor = w.graphics.newPen(w.graphics.PenType.SOLID_COLOR, [0.8, 0.2, 0.2, 1], 1);
+        // ScriptUI: foregroundColor exige Brush (newPen não pinta texto)
+        lblAviso.graphics.foregroundColor = w.graphics.newBrush(w.graphics.BrushType.SOLID_COLOR, [0.8, 0.2, 0.2, 1]);
 
         var gAuto = colEsq.add('group');
         gAuto.alignment = ['fill', 'top'];
@@ -705,7 +706,8 @@
             var totalCells = state.cells.length;
             if (totalCells === 0) {
                 var emptyLbl = cellsGroup.add('statictext', undefined, '(Nenhum card no grid)');
-                emptyLbl.graphics.foregroundColor = w.graphics.newPen(w.graphics.PenType.SOLID_COLOR, [0.55, 0.55, 0.6, 1], 1);
+                // ScriptUI: foregroundColor exige Brush (newPen não pinta texto)
+                emptyLbl.graphics.foregroundColor = w.graphics.newBrush(w.graphics.BrushType.SOLID_COLOR, [0.55, 0.55, 0.6, 1]);
                 cellsGroup.layout.layout(true);
                 return;
             }

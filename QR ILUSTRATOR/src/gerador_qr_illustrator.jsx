@@ -1,5 +1,5 @@
 /**
- * Gerador QR Pro — Adobe Illustrator Script v4.5 Studio Edition (Padrão Ouro)
+ * Gerador QR Pro — Adobe Illustrator Script v4.5.1 Studio Edition (Padrão Ouro)
  * Gerador de QR Code vetorial puro com recursos de estúdio e pré-impressão gráfica.
  * 
  * Melhorias Padrão Ouro:
@@ -807,7 +807,9 @@
     if (doc && doc.swatches) {
       for (var s = 0; s < doc.swatches.length; s++) {
         var sw = doc.swatches[s];
-        if (sw.name && sw.name !== "[None]" && sw.name !== "[Registration]") {
+        // Filtra amostras reservadas do sistema em EN e PT-BR ([None]/[Nenhum], [Registration]/[Registro])
+        if (sw.name && sw.name !== "[None]" && sw.name !== "[Registration]" &&
+            sw.name !== "[Nenhum]" && sw.name !== "[Registro]") {
           swatchNames.push(sw.name);
           validSwatches.push(sw);
         }
@@ -1014,7 +1016,7 @@
       } catch(e) { hasSelection = false; }
     }
 
-    var dlg = new Window("dialog", "Gerador QR Pro v4.5 Studio");
+    var dlg = new Window("dialog", "Gerador QR Pro v4.5.1 Studio");
     dlg.orientation = "column";
     dlg.alignChildren = ["fill", "top"];
     dlg.preferredSize = [520, -1];

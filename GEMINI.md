@@ -32,7 +32,7 @@ flowchart TD
     ROOT --> NP["8. Nuvem de Palavras Pro v2.0 Master\n(Live Preview, Modo Logo Central, Fontes do Documento & Curvas)"]
 ```
 
-#### 2.1. Color Shuffler Ultra (v3.0.0 Master Edition)
+#### 2.1. Color Shuffler Ultra (v3.0.1 Master Edition)
 - **Caminho**: `COLOR SHUFFLER/src/Color-Shuffler.jsx`
 - **Função**: Distribuição matemática e estocástica de cores em centenas de elementos vetoriais.
 - **Destaques**:
@@ -45,7 +45,7 @@ flowchart TD
   - Exportação direta da paleta gerada para o painel de Amostras (*Swatches*) do Illustrator.
   - Importador rápido de códigos HEX múltiplos (Coolors / Web).
 
-#### 2.2. BentoGrid Generator (v4.5.0 Gold Standard Edition)
+#### 2.2. BentoGrid Generator (v4.5.1 Gold Standard Edition)
 - **Caminho**: `BENTO GRID/src/BENTOGRID.jsx`
 - **Função**: Geração algorítmica de layouts Bento Grid modernos para apresentações, websites e mídias sociais.
 - **Destaques**:
@@ -56,7 +56,7 @@ flowchart TD
   - Janela modal copiável de tokens CSS Grid e Tailwind (`Ctrl+A / Ctrl+C`) com posicionamento explícito (`col-start / row-start`).
   - Gestão compacta em grade de 2 colunas para até 16 células com remoção individual e limpeza garantida da camada de preview.
 
-#### 2.3. Universal Grid Brockmann (v6.5.0 Gold Standard Edition)
+#### 2.3. Universal Grid Brockmann (v6.5.1 Gold Standard Edition)
 - **Caminho**: `GRIDS/src/Universal Grid Brockmann.jsx`
 - **Função**: Sistema modular de grades e mancha gráfica baseado nos cânones suíços de Josef Müller-Brockmann.
 - **Destaques**:
@@ -67,7 +67,7 @@ flowchart TD
   - Rótulos editoriais ilimitados (`A..Z, AA, AB...`) com preenchimento explícito e proteção em pranchetas sem margem.
   - Sincronização inteligente de Live Preview na prancheta com atualização instantânea ao alterar qualquer parâmetro.
 
-#### 2.4. Guias de Margem Pro (v3.0.0 Master Edition)
+#### 2.4. Guias de Margem Pro (v3.1.0 Master Edition)
 - **Caminho**: `MARGENS/src/Guias-de-Margem.jsx`
 - **Função**: Demarcação de margens internas, sangria (*bleed*) e marcas de corte profissionais.
 - **Destaques**:
@@ -76,7 +76,7 @@ flowchart TD
   - Presets históricos: Cânone Áureo / Van de Graaf (proporção 2:3:4:6), Golden Ratio ($\phi = 1.618$), Revista A4 e Cartão de Visita.
   - Live Preview na prancheta com camada temporária autolimpante.
 
-#### 2.5. Block Text (v3.0.0 Master Edition)
+#### 2.5. Block Text (v3.0.1 Master Edition)
 - **Caminho**: `TEXTO BLOCADO/src/BLOCK TEXT.jsx`
 - **Função**: Alinhador e redimensionador de múltiplos text frames para mesma largura horizontal com ritmo vertical rígido.
 - **Destaques**:
@@ -85,7 +85,7 @@ flowchart TD
   - Alternância harmônica de cores entre linhas com paletas editoriais ou amostras do documento.
   - Agrupamento automático e preservação da coordenada de âncora original.
 
-#### 2.6. Halftone Pro (v2.0.0 Studio Edition)
+#### 2.6. Halftone Pro (v2.0.1 Studio Edition)
 - **Caminho**: `HALFTONE/src/Halftone.jsx`
 - **Função**: Geração de retículas e meio-tom (*halftone*) vetorial a partir de gradientes, imagens ou vetores.
 - **Destaques**:
@@ -94,7 +94,7 @@ flowchart TD
   - Otimização extrema para *CompoundPath*, reduzindo em até 80% o peso do arquivo.
   - Live Preview com amostragem em ScriptUI canvas.
 
-#### 2.7. Gerador QR Pro (v4.5.0 Studio Edition)
+#### 2.7. Gerador QR Pro (v4.5.1 Studio Edition)
 - **Caminho**: `QR ILUSTRATOR/src/gerador_qr_illustrator.jsx`
 - **Função**: Criação de códigos QR vetoriais puros de nível industrial com certificação ISO 18004.
 - **Destaques**:
@@ -104,7 +104,7 @@ flowchart TD
   - Modo Lote CSV com geração automatizada de múltiplos códigos em grid e legendas editáveis.
   - Proteção central de logotipo com badge e correção de erro nível H (30%).
 
-#### 2.8. Nuvem de Palavras Pro (v2.0.0 Master Edition)
+#### 2.8. Nuvem de Palavras Pro (v2.0.2 Master Edition)
 - **Caminho**: `NUVEM DE PALAVRAS/src/Nuvem-de-Palavras.jsx`
 - **Função**: Geração paramétrica e estocástica de nuvens de palavras tipográficas e vetorizadas na prancheta ativa.
 - **Destaques**:
@@ -170,37 +170,37 @@ SCRIPTS ILLUSTRATOR/
 │           └── SKILL.md            # Integração MCP com o Illustrator Beta
 ├── BENTO GRID/
 │   ├── src/
-│   │   └── BENTOGRID.jsx           # Código-fonte v4.0 Master
+│   │   └── BENTOGRID.jsx           # Código-fonte v4.5.1 Gold
 │   └── README.md
 ├── COLOR SHUFFLER/
 │   ├── src/
-│   │   └── Color-Shuffler.jsx      # Código-fonte v3.0 Master
+│   │   └── Color-Shuffler.jsx      # Código-fonte v3.0.1 Master
 │   └── README.md
 ├── GRIDS/
 │   ├── src/
-│   │   └── Universal Grid Brockmann.jsx # Código-fonte v6.0 Master
+│   │   └── Universal Grid Brockmann.jsx # Código-fonte v6.5.1 Gold
 │   └── README.md
 ├── HALFTONE/
 │   ├── src/
-│   │   └── Halftone.jsx            # Código-fonte v2.0 Studio
+│   │   └── Halftone.jsx            # Código-fonte v2.0.1 Studio
 │   └── README.md
 ├── MARGENS/
 │   ├── src/
-│   │   └── Guias-de-Margem.jsx     # Código-fonte v3.0 Master
+│   │   └── Guias-de-Margem.jsx     # Código-fonte v3.1.0 Master
 │   └── README.md
 ├── QR ILUSTRATOR/
 │   ├── exemplos/
 │   │   └── exemplo_lote.csv # CSV de testes para lote
 │   ├── src/
-│   │   └── gerador_qr_illustrator.jsx # Código-fonte v4.5 Studio
+│   │   └── gerador_qr_illustrator.jsx # Código-fonte v4.5.1 Studio
 │   └── README.md
 ├── TEXTO BLOCADO/
 │   ├── src/
-│   │   └── BLOCK TEXT.jsx          # Código-fonte v3.0 Master
+│   │   └── BLOCK TEXT.jsx          # Código-fonte v3.0.1 Master
 │   └── README.md
 ├── NUVEM DE PALAVRAS/
 │   ├── src/
-│   │   └── Nuvem-de-Palavras.jsx   # Código-fonte v1.0 Master
+│   │   └── Nuvem-de-Palavras.jsx   # Código-fonte v2.0.2 Master
 │   └── README.md
 ├── scratch/
 │   └── test_syntax.js              # Analisador estático de sintaxe ES3

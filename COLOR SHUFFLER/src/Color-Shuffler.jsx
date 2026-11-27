@@ -4,7 +4,7 @@
  *              contínuos (0°-360°), coloração de grafos (Anti-Clumping) e morfologia
  *              vetorial para o Adobe Illustrator.
  * @author Ramon Cavalcanti & Antigravity Suite
- * @version 3.0.0 (Master Edition)
+ * @version 3.0.1 (Master Edition)
  * @target illustrator
  * @compatibility CC 2019 - CC 2026, Win/Mac
  */
@@ -46,7 +46,7 @@
     // =========================================================
     var CFG = {
         scriptName: 'Color Shuffler Ultra',
-        version: '3.0.0',
+        version: '3.0.1',
         edition: 'Master Edition',
         paletas: {
             'Frescatto Gastronomia': [
@@ -619,7 +619,8 @@
         grpStatus.alignChildren = ['left', 'center'];
         grpStatus.margins = [10, 8, 10, 8];
         var lblStatus = grpStatus.add('statictext', undefined, '✓ ' + items.length + ' vetores prontos | Modo de Cor: ' + (doc.documentColorSpace === DocumentColorSpace.RGB ? 'RGB' : 'CMYK'));
-        lblStatus.graphics.foregroundColor = win.graphics.newPen(win.graphics.PenType.SOLID_COLOR, [0.1, 0.65, 0.35, 1], 1);
+        // ScriptUI: foregroundColor exige Brush (newPen não pinta texto)
+        lblStatus.graphics.foregroundColor = win.graphics.newBrush(win.graphics.BrushType.SOLID_COLOR, [0.1, 0.65, 0.35, 1]);
 
         // ==========================================
         // PAINEL 1: ORIGEM & HARMONIAS CROMÁTICAS

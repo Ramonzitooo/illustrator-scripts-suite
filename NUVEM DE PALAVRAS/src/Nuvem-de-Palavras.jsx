@@ -5,7 +5,7 @@
  *              leitura de fontes do documento, empacotamento em Espiral de Arquimedes, colisão AABB,
  *              escala logarítmica/linear, conversão em curvas e botão de re-seed estocástico.
  * @author Ramon Cavalcanti & Antigravity Suite
- * @version 2.0.1 (Master Edition)
+ * @version 2.0.2 (Master Edition)
  * @target illustrator
  * @compatibility CS6 - CC 2026, Win/Mac
  */
@@ -41,7 +41,7 @@
     // =========================================================
     var CFG = {
         scriptName: 'Nuvem de Palavras Pro',
-        version: '2.0.1',
+        version: '2.0.2',
         edition: 'Master Edition',
         aiVers: parseFloat(app.version),
         isMac: /mac/i.test($.os),
@@ -653,6 +653,7 @@
 
     function coletarFontesDoSistema(items, seenFontNames) {
         var defaultIndex = 0;
+        var preferredFound = false;
         try {
             var allFonts = app.textFonts;
             for (var i = 0; i < allFonts.length && items.length < 120; i++) {
@@ -665,8 +666,11 @@
                             fontObj: f,
                             name: f.name
                         });
-                        if (items.length === 1 && /myriad|helvetica|arial|segoe|roboto|montserrat/i.test(f.family || f.name)) {
-                            defaultIndex = 0;
+                        // Define como padrão a primeira família editorial/UI conhecida,
+                        // em qualquer posição da lista (não apenas se for a 1ª coletada)
+                        if (!preferredFound && /myriad|helvetica|arial|segoe|roboto|montserrat/i.test(f.family || f.name)) {
+                            defaultIndex = items.length - 1;
+                            preferredFound = true;
                         }
                     }
                 } catch (eF) {}

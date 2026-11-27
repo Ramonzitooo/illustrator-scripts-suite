@@ -4,7 +4,7 @@
  *              suporta auto-encaixe em caixa delimitadora (Fit to Bounding Box),
  *              conversão em curvas (Create Outlines), alternância de cores e Live Preview.
  * @author Ramon Cavalcanti & Antigravity Suite
- * @version 3.0.0 (Master Edition)
+ * @version 3.0.1 (Master Edition)
  * @target illustrator
  * @compatibility CC 2019 - CC 2026, Win/Mac
  */
@@ -29,7 +29,7 @@
     // =========================================================
     var CFG = {
         scriptName: 'BLOCK TEXT',
-        version: '3.0.0',
+        version: '3.0.1',
         edition: 'Master Edition',
         aiVers: parseFloat(app.version),
         isMac: /mac/i.test($.os),
@@ -413,7 +413,8 @@
             infoText += ' + Caixa Guia (' + boxWidthUser + ' × ' + boxHeightUser + ' ' + detectarUnidadeDocumento() + ')';
         }
         var lblInfo = grpInfo.add('statictext', undefined, infoText);
-        lblInfo.graphics.foregroundColor = w.graphics.newPen(w.graphics.PenType.SOLID_COLOR, [0.1, 0.65, 0.35, 1], 1);
+        // ScriptUI: foregroundColor exige Brush (newPen não pinta texto)
+        lblInfo.graphics.foregroundColor = w.graphics.newBrush(w.graphics.BrushType.SOLID_COLOR, [0.1, 0.65, 0.35, 1]);
 
         // Painel: Dimensões e Alinhamento
         var pnlDim = w.add('panel', undefined, '1. Largura & Espaçamento');

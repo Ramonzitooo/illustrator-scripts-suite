@@ -1,5 +1,5 @@
 /**
- * Halftone Pro v2.0.0
+ * Halftone Pro v2.0.1
  *
  * Gera padrões profissionais de halftone (meio-tom) vetorial a partir de:
  *   - Imagens (Raster ou Placed)
@@ -18,7 +18,7 @@
  *   [+] UX & Acessibilidade: Sliders sincronizados, tooltips e estimador de densidade
  *
  * @author    Halftone Pro for Adobe Illustrator
- * @version   2.0.0
+ * @version   2.0.1
  * @target    illustrator
  * @compat    CS6 - CC 2026, Windows & macOS
  * @license   MIT
@@ -35,7 +35,7 @@
     // =========================================================
     var CFG = {
         scriptName: 'Halftone Pro',
-        version:    '2.0.0',
+        version:    '2.0.1',
         aiVers:     parseFloat(app.version),
         isMac:      /mac/i.test($.os),
         maxSafeShapes: 20000,
@@ -939,10 +939,11 @@
         };
 
         // Slider e Edittext sincronizados com validação
+        // (limites do bind idênticos aos ranges nativos de cada slider, evitando valores fora da faixa)
         bindSliderAndEdit(sldAng, edAng, -90, 90, 0, onControlChange);
-        bindSliderAndEdit(sldSp, edSp, 1, 60, 1, onControlChange);
-        bindSliderAndEdit(sldMin, edMin, 0, 30, 1, onControlChange);
-        bindSliderAndEdit(sldMax, edMax, 0.5, 60, 1, onControlChange);
+        bindSliderAndEdit(sldSp, edSp, 2, 40, 1, onControlChange);
+        bindSliderAndEdit(sldMin, edMin, 0, 20, 1, onControlChange);
+        bindSliderAndEdit(sldMax, edMax, 1, 40, 1, onControlChange);
 
         chkDocPreview.onClick = function () {
             if (chkDocPreview.value) {
